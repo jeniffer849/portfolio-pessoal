@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+    <div class="header">
+        <div class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobreMim.html">Sobre mim</a>
+            <a href="formacao.html">Formação</a>
+            <a href="portfolio.html">Portfólio</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </div>
+    <section class="content">
+        <div class="contato">
+            <h1>Entre em contato</h1>
+            <!-- parte de contato por email -->
+            <form class="form" method="POST" action="./email.php">
+                <input class="field" name="name" placeholder="Nome">
+                <input class="field" name="email" placeholder="E-mail">
+                <textarea class="field" name="mensagem" placeholder="Digite sua mensagem"></textarea>
+                <input class="enviar" name="Enviar" value="Enviar">
+            </form>
+            <!-- apenas imagens de outros tipos de contato, a pagina ainda não está responsiva -->
+            <img  class="imagem1" src="imagens/instagram.png" width="5%" height="5%">
+        
+            <img  class="imagem1" src="imagens/whatsapp.png" width="5%" height="5%">
+        </div>
+         
+    </section>
+     <footer>
+        <p>&copy;JenifferSoares</p>
+    </footer>
+</body>
+</html>
